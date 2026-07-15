@@ -1,0 +1,6 @@
+{
+  "name": "Cyborg Mercenary Shooter",
+  "description": "A dystopian pixel-art 2D action game featuring a cyborg mercenary, multiple weapons, destructible environments, enemy mutations, and epic boss battles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
